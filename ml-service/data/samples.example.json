@@ -1,0 +1,27 @@
+[
+  {
+    "resume_text": "Senior Software Engineer with 7+ years at Google and Microsoft. Built scalable microservices in Python and Java on AWS. Led team, mentored juniors. Kubernetes, Docker, Terraform. Based in San Francisco. 2018-2024",
+    "job_description": "Senior Backend Engineer at Google. Expertise in Python/Java, microservices, AWS, Kubernetes, Docker. 5+ years experience. Location: San Francisco.",
+    "label": 90
+  },
+  {
+    "resume_text": "Frontend Developer, 3 years. React, Vue, HTML, CSS, basic Node.js. Experience at retail startup. Located in Berlin. 2021-2024",
+    "job_description": "Senior Backend Engineer (Java, Spring Boot, AWS, Docker). 7+ years required. Location: San Francisco.",
+    "label": 30
+  },
+  {
+    "resume_text": "Data Scientist with 5 years. Python, TensorFlow, PyTorch, NLP, transformers. Projects in recommendation systems. Location: London. 2019-2024",
+    "job_description": "Machine Learning Engineer focusing on NLP and transformers. Python, PyTorch, AWS. 4+ years. Preferred locations: London or remote.",
+    "label": 85
+  },
+  {
+    "resume_text": "DevOps Engineer, 6 years. AWS, Azure, Kubernetes, Docker, Terraform, GitHub Actions. Worked with fintech in New York. 2017-2023",
+    "job_description": "Cloud DevOps Engineer. AWS, Kubernetes, Terraform, CI/CD. Prefer experience in finance. NYC based.",
+    "label": 80
+  },
+  {
+    "resume_text": "Mobile Developer with 4 years. Swift, Kotlin, Flutter. Apps deployed to App Store and Play Store. Based in London. 2020-2024",
+    "job_description": "iOS/Android Engineer. Swift or Kotlin required, Flutter nice-to-have. 3+ years. Location: London.",
+    "label": 75
+  }
+]

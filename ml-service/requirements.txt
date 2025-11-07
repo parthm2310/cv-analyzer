@@ -1,0 +1,19 @@
+# FastAPI and server
+fastapi>=0.110.0
+uvicorn[standard]>=0.29.0
+pydantic>=2.7.0
+
+# Machine Learning
+scikit-learn>=1.4.0
+numpy>=1.26.0
+joblib>=1.3.2
+
+# HTTP client (for training script)
+requests>=2.31.0
+
+# Optional: NLP library for testing (test_extraction.py)
+# Uncomment if you need to run test_extraction.py
+# spacy>=3.7.0
+# Note: After installing spacy, download the model:
+# python -m spacy download en_core_web_sm
+
